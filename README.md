@@ -4,7 +4,7 @@
 
 I build practical AI and software systems — from **RAG/LLM applications** and **agentic workflows** to security-focused tools and full-stack products. I like turning prototypes into reliable, usable software with clear documentation and measurable outcomes.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shreyasshetty.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://codewithshreyasshetty.github.io/shreyas-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyasashokshetty/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codewithshreyasshetty)
 
@@ -31,4 +31,4 @@ I build practical AI and software systems — from **RAG/LLM applications** and 
 - Exploring dependable agentic systems and AI security
 - Open to collaborating on useful open-source and AI products
 
-> Explore the pinned repositories below, or connect with me on [LinkedIn](https://www.linkedin.com/in/shreyasashokshetty/) and through my [portfolio](https://shreyasshetty.netlify.app/).
+> Explore the pinned repositories below, or connect with me on [LinkedIn](https://www.linkedin.com/in/shreyasashokshetty/) and through my [portfolio](https://codewithshreyasshetty.github.io/shreyas-portfolio/).
