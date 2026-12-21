@@ -32,3 +32,14 @@ I build practical AI and software systems — from **RAG/LLM applications** and 
 - Open to collaborating on useful open-source and AI products
 
 > Explore the pinned repositories below, or connect with me on [LinkedIn](https://www.linkedin.com/in/shreyasashokshetty/) and through my [portfolio](https://codewithshreyasshetty.github.io/shreyas-portfolio/).
+
+## AI + Cybersecurity
+
+Building AI systems with product security, SOC and AppSec in mind — from LLM guardrails to OWASP-aligned API testing.
+
+| Area | Project | Focus |
+| --- | --- | --- |
+| SOC / threat detection | [soc-threat-detection-dashboard](https://github.com/codewithshreyasshetty/soc-threat-detection-dashboard) | SOC dashboard for detecting and triaging security threats |
+| API security / AppSec | [api-security-scanner](https://github.com/codewithshreyasshetty/api-security-scanner) | API security scanning aligned with OWASP risks |
+| AI guardrails | [agentic-workflow-guardrails](https://github.com/codewithshreyasshetty/agentic-workflow-guardrails) | Guardrails for safer agentic and LLM workflows |
+| Document authentication | [ai-document-authentication](https://github.com/codewithshreyasshetty/ai-document-authentication) | AI-assisted document authentication and verification |
